@@ -1,4 +1,4 @@
-# Aahar Concierge — responsive website
+# Aahar Concierge - responsive website
 
 A responsive HTML/CSS/JavaScript website prototype for an AI-powered Kolkata food heritage experience.
 
