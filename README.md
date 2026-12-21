@@ -2,10 +2,6 @@
 
 A responsive HTML/CSS/JavaScript website prototype for an AI-powered Kolkata food heritage experience.
 
-## About
-
-Aahar Heritage is a guide to Kolkata’s iconic food, local eateries, recipes, and stories.
-
 ## Live website
 
 Visit the deployed site: [Aahar Heritage Website](https://pritha19-hp.github.io/Aahar_Heritage/).
