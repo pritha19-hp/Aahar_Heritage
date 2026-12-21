@@ -4,7 +4,7 @@ A responsive HTML/CSS/JavaScript website prototype for an AI-powered Kolkata foo
 
 ## Live website
 
-Visit the deployed site: [Aahar Heritage on GitHub Pages](https://pritha19-hp.github.io/Aahar_Heritage/).
+Visit the deployed site: [Aahar Heritage Website](https://pritha19-hp.github.io/Aahar_Heritage/).
 
 ## Run locally
 
