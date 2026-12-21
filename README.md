@@ -2,6 +2,10 @@
 
 A responsive HTML/CSS/JavaScript website prototype for an AI-powered Kolkata food heritage experience.
 
+## Live website
+
+Visit the deployed site: [Aahar Heritage on GitHub Pages](https://pritha19-hp.github.io/Aahar_Heritage/).
+
 ## Run locally
 
 - Easiest: open `index.html` in a modern browser. An internet connection is needed for Google Fonts, map tiles, Leaflet, and remote photography.
