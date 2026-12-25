@@ -1,0 +1,17 @@
+.language-picker{position:relative;flex:0 0 auto;color:var(--ink,#25271f);font-family:var(--sans,Arial,sans-serif);z-index:1100}
+.language-picker summary{display:flex;align-items:center;gap:8px;min-height:40px;padding:5px 10px;border:1px solid var(--line,#d9cfbd);border-radius:8px;cursor:pointer;list-style:none;background:transparent;color:#53636b}
+.language-picker summary::-webkit-details-marker{display:none}
+.language-picker summary:hover,.language-picker[open] summary{border-color:var(--red,#a64032);background:#fff9ef}
+.language-picker summary:focus-visible,.language-menu button:focus-visible{outline:2px solid var(--red,#a64032);outline-offset:3px}
+.language-picker svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.language-code{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;gap:2px;font-size:12px;letter-spacing:.4px}
+.language-code small,.language-code strong{font:500 12px/1.05 var(--sans,Arial,sans-serif)}
+.language-menu{position:absolute;right:0;top:calc(100% + 8px);width:180px;padding:8px;background:var(--paper,#f5efe3);border:1px solid var(--line,#d9cfbd);border-radius:10px;box-shadow:0 10px 25px #30281924}
+.language-menu p{margin:5px 8px 8px;color:var(--muted,#777366);font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.language-menu button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:10px 8px;border:0;border-radius:5px;background:transparent;color:var(--ink,#25271f);text-align:left;font-size:14px}
+.language-menu button span{font-size:10px;color:var(--muted,#777366)}
+.language-menu button:hover,.language-menu button[aria-pressed=true]{background:var(--paper2,#eee5d5);color:var(--red,#a64032)}
+.site-header:has(.language-picker){gap:12px}
+@media(max-width:1100px){.site-header:has(.language-picker){padding-left:4%;padding-right:4%;gap:9px}.site-header:has(.language-picker) .main-nav{gap:14px}}
+@media(max-width:680px){.site-header:has(.language-picker){gap:7px}.site-header:has(.language-picker) .menu-toggle{margin-right:0}.language-picker summary{padding:4px 7px;gap:5px;min-height:36px}.language-picker svg{width:20px;height:20px}.language-code small,.language-code strong{font-size:10px}.site-header:has(.language-picker) .nav-cta{font-size:9px}.site-header:has(.language-picker) .nav-cta span{margin-left:3px}}
+@media(max-width:390px){.site-header:has(.language-picker) .brand small{display:none}.site-header:has(.language-picker) .brand{gap:5px}}
